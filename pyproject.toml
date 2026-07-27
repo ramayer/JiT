@@ -1,0 +1,21 @@
+[project]
+name = "jit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "einops>=0.8.2",
+    "gdown>=6.1.0",
+    "numpy>=2.5.1",
+    "opencv-python>=5.0.0.93",
+    "scipy>=1.18.0",
+    "tensorboard>=2.21.0",
+    "timm>=1.0.28",
+    "torch>=2.13.0",
+    "torch-fidelity",
+    "torchvision>=0.28.0",
+]
+
+[tool.uv.sources]
+torch-fidelity = { git = "https://github.com/LTH14/torch-fidelity.git", rev = "master" }
