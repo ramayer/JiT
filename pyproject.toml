@@ -7,6 +7,7 @@ requires-python = ">=3.12"
 dependencies = [
     "einops>=0.8.2",
     "gdown>=6.1.0",
+    "hierarchical-binary-quantization",
     "numpy>=2.5.1",
     "opencv-python>=5.0.0.93",
     "scipy>=1.18.0",
@@ -19,3 +20,4 @@ dependencies = [
 
 [tool.uv.sources]
 torch-fidelity = { git = "https://github.com/LTH14/torch-fidelity.git", rev = "master" }
+hierarchical-binary-quantization = { git = "https://github.com/ramayer/hierarchical-binary-quantization" }
