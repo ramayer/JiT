@@ -8,6 +8,7 @@ dependencies = [
     "einops>=0.8.2",
     "gdown>=6.1.0",
     "hierarchical-binary-quantization",
+    "mlflow>=3.15.1",
     "numpy>=2.5.1",
     "opencv-python>=5.0.0.93",
     "scipy>=1.18.0",
