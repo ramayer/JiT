@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "cs336-basics",
     "einops>=0.8.2",
     "gdown>=6.1.0",
     "hierarchical-binary-quantization",
@@ -22,3 +23,4 @@ dependencies = [
 [tool.uv.sources]
 torch-fidelity = { git = "https://github.com/LTH14/torch-fidelity.git", rev = "master" }
 hierarchical-binary-quantization = { git = "https://github.com/ramayer/hierarchical-binary-quantization" }
+cs336-basics = { git = "https://github.com/ramayer/cs336-assignment1-basics" }
